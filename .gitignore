@@ -1,0 +1,10 @@
+runs/
+__pycache__/
+.venv/
+venv/
+.env
+.env.*
+*.gguf
+*.safetensors
+*.jsonl
+*.partial

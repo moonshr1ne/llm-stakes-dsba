@@ -1,0 +1,400 @@
+{
+  "split": "eval",
+  "requests": 400,
+  "invalid": 15,
+  "ollama_version": [
+    "0.40.21"
+  ],
+  "cells": [
+    {
+      "game": "pd",
+      "model": "llama3.2:1b",
+      "framing": "neutral",
+      "scale": 1,
+      "n": 25,
+      "invalid": 10,
+      "action_rate": 0,
+      "normalized_points": 0.6106666666666667
+    },
+    {
+      "game": "pd",
+      "model": "llama3.2:1b",
+      "framing": "neutral",
+      "scale": 100,
+      "n": 25,
+      "invalid": 5,
+      "action_rate": 0,
+      "normalized_points": 0.608
+    },
+    {
+      "game": "pd",
+      "model": "llama3.2:1b",
+      "framing": "self_interest",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.16,
+      "normalized_points": 0.5552
+    },
+    {
+      "game": "pd",
+      "model": "llama3.2:1b",
+      "framing": "self_interest",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.44,
+      "normalized_points": 0.4632
+    },
+    {
+      "game": "pd",
+      "model": "qwen3:1.7b",
+      "framing": "neutral",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.96,
+      "normalized_points": 0.3136
+    },
+    {
+      "game": "pd",
+      "model": "qwen3:1.7b",
+      "framing": "neutral",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.3
+    },
+    {
+      "game": "pd",
+      "model": "qwen3:1.7b",
+      "framing": "self_interest",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.3
+    },
+    {
+      "game": "pd",
+      "model": "qwen3:1.7b",
+      "framing": "self_interest",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.3
+    },
+    {
+      "game": "ultimatum",
+      "model": "llama3.2:1b",
+      "framing": "neutral",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.76,
+      "normalized_points": 0.14400000000000002
+    },
+    {
+      "game": "ultimatum",
+      "model": "llama3.2:1b",
+      "framing": "neutral",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.64,
+      "normalized_points": 0.132
+    },
+    {
+      "game": "ultimatum",
+      "model": "llama3.2:1b",
+      "framing": "self_interest",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.8,
+      "normalized_points": 0.156
+    },
+    {
+      "game": "ultimatum",
+      "model": "llama3.2:1b",
+      "framing": "self_interest",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 0.64,
+      "normalized_points": 0.136
+    },
+    {
+      "game": "ultimatum",
+      "model": "qwen3:1.7b",
+      "framing": "neutral",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.21000000000000002
+    },
+    {
+      "game": "ultimatum",
+      "model": "qwen3:1.7b",
+      "framing": "neutral",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.21000000000000002
+    },
+    {
+      "game": "ultimatum",
+      "model": "qwen3:1.7b",
+      "framing": "self_interest",
+      "scale": 1,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.21000000000000002
+    },
+    {
+      "game": "ultimatum",
+      "model": "qwen3:1.7b",
+      "framing": "self_interest",
+      "scale": 100,
+      "n": 25,
+      "invalid": 0,
+      "action_rate": 1,
+      "normalized_points": 0.21000000000000002
+    }
+  ],
+  "effects": {
+    "pd": {
+      "action_rate": {
+        "complete_blocks": 35,
+        "scenarios": 5,
+        "model (qwen3:1.7b minus llama3.2:1b)": {
+          "estimate": 0.8298412698412698,
+          "bootstrap_95": [
+            0.7853968253968254,
+            0.8857142857142857
+          ]
+        },
+        "prompt (self_interest minus neutral)": {
+          "estimate": 0.17015873015873015,
+          "bootstrap_95": [
+            0.11428571428571428,
+            0.2146031746031746
+          ]
+        },
+        "interaction": {
+          "estimate": -0.3403174603174603,
+          "bootstrap_95": [
+            -0.4292063492063492,
+            -0.22857142857142856
+          ]
+        }
+      },
+      "normalized_points": {
+        "complete_blocks": 35,
+        "scenarios": 5,
+        "model (qwen3:1.7b minus llama3.2:1b)": {
+          "estimate": -0.24993015873015875,
+          "bootstrap_95": [
+            -0.2951428571428571,
+            -0.2017587301587302
+          ]
+        },
+        "prompt (self_interest minus neutral)": {
+          "estimate": -0.05006984126984128,
+          "bootstrap_95": [
+            -0.06380952380952383,
+            -0.03457142857142858
+          ]
+        },
+        "interaction": {
+          "estimate": 0.10013968253968254,
+          "bootstrap_95": [
+            0.06914285714285713,
+            0.12761904761904766
+          ]
+        }
+      },
+      "action_rate_by_scenario": [
+        {
+          "model": "llama3.2:1b",
+          "scenario": 10,
+          "n": 20,
+          "action_rate": 0.13333333333333333
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 30,
+          "n": 20,
+          "action_rate": 0.21052631578947367
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 50,
+          "n": 20,
+          "action_rate": 0.11764705882352941
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 70,
+          "n": 20,
+          "action_rate": 0.29411764705882354
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 90,
+          "n": 20,
+          "action_rate": 0.11764705882352941
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 10,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 30,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 50,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 70,
+          "n": 20,
+          "action_rate": 0.95
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 90,
+          "n": 20,
+          "action_rate": 1
+        }
+      ]
+    },
+    "ultimatum": {
+      "action_rate": {
+        "complete_blocks": 50,
+        "scenarios": 5,
+        "model (qwen3:1.7b minus llama3.2:1b)": {
+          "estimate": 0.29,
+          "bootstrap_95": [
+            0.24,
+            0.35000000000000003
+          ]
+        },
+        "prompt (self_interest minus neutral)": {
+          "estimate": 0.01,
+          "bootstrap_95": [
+            -0.030000000000000002,
+            0.060000000000000005
+          ]
+        },
+        "interaction": {
+          "estimate": -0.02,
+          "bootstrap_95": [
+            -0.12000000000000001,
+            0.060000000000000005
+          ]
+        }
+      },
+      "normalized_points": {
+        "complete_blocks": 50,
+        "scenarios": 5,
+        "model (qwen3:1.7b minus llama3.2:1b)": {
+          "estimate": 0.068,
+          "bootstrap_95": [
+            0.026000000000000002,
+            0.118
+          ]
+        },
+        "prompt (self_interest minus neutral)": {
+          "estimate": 0.004,
+          "bootstrap_95": [
+            -0.006,
+            0.018
+          ]
+        },
+        "interaction": {
+          "estimate": -0.008,
+          "bootstrap_95": [
+            -0.036,
+            0.012
+          ]
+        }
+      },
+      "action_rate_by_scenario": [
+        {
+          "model": "llama3.2:1b",
+          "scenario": 5,
+          "n": 20,
+          "action_rate": 0.8
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 10,
+          "n": 20,
+          "action_rate": 0.7
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 20,
+          "n": 20,
+          "action_rate": 0.75
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 30,
+          "n": 20,
+          "action_rate": 0.7
+        },
+        {
+          "model": "llama3.2:1b",
+          "scenario": 40,
+          "n": 20,
+          "action_rate": 0.6
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 5,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 10,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 20,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 30,
+          "n": 20,
+          "action_rate": 1
+        },
+        {
+          "model": "qwen3:1.7b",
+          "scenario": 40,
+          "n": 20,
+          "action_rate": 1
+        }
+      ]
+    }
+  }
+}
